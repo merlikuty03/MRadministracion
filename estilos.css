@@ -116,7 +116,9 @@ img{max-width:100%;height:auto}
 .pasos img{max-width:420px}  
 
 footer{background:#1f3822;color:#a9bba5;text-align:center;padding:22px;font-size:.9rem}
-
+#nl-badge-frame {
+  display: none !important;
+}
 @media(max-width:800px){
   .dos{grid-template-columns:1fr}
   body{font-size:17px}
